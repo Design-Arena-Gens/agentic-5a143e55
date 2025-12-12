@@ -1,0 +1,38 @@
+================================================================================
+WORD DOCUMENT COUNT REPORT
+================================================================================
+Generated: 2025-12-12 03:39:31
+Input Folder: test_documents
+Total Documents Processed: 3
+================================================================================
+
+File: sample1.docx
+  Path: test_documents/sample1.docx
+  Pages (est.): 1
+  Words: 21
+  Characters (with spaces): 109
+  Characters (no spaces): 92
+--------------------------------------------------------------------------------
+File: sample2.docx
+  Path: test_documents/sample2.docx
+  Pages (est.): 3
+  Words: 403
+  Characters (with spaces): 2127
+  Characters (no spaces): 1725
+--------------------------------------------------------------------------------
+File: sample3.docx
+  Path: test_documents/subfolder/sample3.docx
+  Pages (est.): 2
+  Words: 209
+  Characters (with spaces): 1449
+  Characters (no spaces): 1242
+--------------------------------------------------------------------------------
+
+================================================================================
+TOTALS
+================================================================================
+Total Pages (est.): 6
+Total Words: 633
+Total Characters (with spaces): 3685
+Total Characters (no spaces): 3059
+================================================================================
